@@ -184,7 +184,7 @@ function getMinimapContent(context) {
 				};
 			},
 			displayText: "characters",
-			showOverlay: "mouse-over"
+			showOverlay: "always"
 		})
 	];
 }
